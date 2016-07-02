@@ -1,1 +1,1 @@
-# Adding entries to playlist with a custom download handler
+# Adding entries to a playlist with a custom download handler
